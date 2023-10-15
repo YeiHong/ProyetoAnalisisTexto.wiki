@@ -1,4 +1,7 @@
 En este apartado se encuentra el documento donde se describe cómo fue aplicada la metodología de analítica de textos y los resultados obtenidos en cada una de las fase con el siguiente contenido:
+
+<https://github.com/YeiHong/ProyetoAnalisisTexto/blob/main/Proyecto1_Etapa1.pdf>
+
 1. Entendimiento del negocio y enfoque analítico.
 2. Entendimiento y preparación de los datos.
 2.1. Entendimiento de los datos.
