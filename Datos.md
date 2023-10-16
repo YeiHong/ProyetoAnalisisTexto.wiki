@@ -1,1 +1,0 @@
-Acá se encuentra el }conjunto de datos resultado de la fase de entendimiento y preparación de los datos.
