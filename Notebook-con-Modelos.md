@@ -1,0 +1,1 @@
+Acá puede encontrar los modelos analíticos desarrollados (Software) en un Notebook ipyn. El proyecto se trabajo en google colab.
